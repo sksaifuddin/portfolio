@@ -11,7 +11,7 @@ export const DATA = {
     "A passionate software developer with a knack for crafting innovative solutions to complex problems.",
   summary:
     "I am a full stack developer in Canada with a passion for building scalable and efficient systems using Javascript and Java Technologies on Cloud.",
-  avatarUrl: "/me.jpg",
+  avatarUrl: "/work/me.jpg",
   skills: [
     "Javascript", "Typescript",
     "Angular", "React", "Node.js",
@@ -21,7 +21,7 @@ export const DATA = {
     "HTML", "Git", "CSS/SASS", "MySQL", "Web Components", "Jest", "JUnit", 
   ],
   navbar: [
-    { href: "/", icon: HomeIcon, label: "Home" },
+    { href: "/", icon: HomeIcon, label: "Main site" },
     { href: "https://shaik-saifuddin-notes.netlify.app/docs/home/", icon: NotebookIcon, label: "Digital Garden" },
   ],
   contact: {
@@ -72,7 +72,7 @@ export const DATA = {
       badges: [],
       location: "Halifax",
       title: "Platform Engineer",
-      logoUrl: "/resmed-logo.png",
+      logoUrl: "/work/resmed-logo.png",
       start: "Feb 2025",
       end: "Present",
       description:
@@ -84,7 +84,7 @@ export const DATA = {
       badges: [],
       location: "Halifax",
       title: "IT Developer",
-      logoUrl: "/cra-logo.png",
+      logoUrl: "/work/cra-logo.png",
       start: "Jan 2024",
       end: "Dec 2024",
       description:
@@ -96,7 +96,7 @@ export const DATA = {
       href: "https://www.abjayon.com/",
       location: "Hyderabad",
       title: "Senior Software Engineer",
-      logoUrl: "/abjayon-logo.jpg",
+      logoUrl: "/work/abjayon-logo.jpg",
       start: "Nov 2018",
       end: "Aug 2022",
       description:
@@ -108,7 +108,7 @@ export const DATA = {
       school: "Dalhousie University, Canada",
       href: "https://www.dal.ca/",
       degree: "Master of Applied Computer Science",
-      logoUrl: "/dal-logo.png",
+      logoUrl: "/work/dal-logo.png",
       start: "2023",
       end: "2024",
     },
@@ -116,7 +116,7 @@ export const DATA = {
       school: "Osmania University, India",
       href: "https://www.osmania.ac.in/",
       degree: "Bachelor of Engineering in Information Technology",
-      logoUrl: "/osmania-logo.png",
+      logoUrl: "/work/osmania-logo.png",
       start: "2013",
       end: "2017",
     },
@@ -142,7 +142,7 @@ export const DATA = {
       links: [
        
       ],
-      image: "/no-code-api-builder.png",
+      image: "/work/no-code-api-builder.png",
       video:
         "",
     },
@@ -181,7 +181,7 @@ export const DATA = {
       ],
       links: [
       ],
-      image: "/mario-game.png",
+      image: "/work/mario-game.png",
       video: "",
     },
   ],
@@ -193,7 +193,7 @@ export const DATA = {
       description:
         "Fixed a bug to escape special characters in .env in official Visual Studio Code repo.",
       image:
-        "/vscode-logo.png",
+        "/work/vscode-logo.png",
       links: [
         {
           title: "Pull Request",
@@ -209,7 +209,7 @@ export const DATA = {
       description:
         "Ng-speed-test: Made changes to Angular code to check the internet connection. ",
       image:
-        "/angular-logo.jpg",
+        "/work/angular-logo.jpg",
       links: [
         {
           title: "Pull Request",
@@ -225,7 +225,7 @@ export const DATA = {
       description:
         "Code refactoring using various refactoring techniques to improve code quality.",
       image:
-        "/java-logo.png",
+        "/work/java-logo.png",
       links: [
         {
           title: "Pull Request",
@@ -241,7 +241,7 @@ export const DATA = {
       description:
         "Contributor to Stack Overflow, aiding the developer community.",
       image:
-        "stackoverflow-logo.png",
+        "/work/stackoverflow-logo.png",
       links: [
         {
           title: "Profile",
@@ -257,7 +257,7 @@ export const DATA = {
       description:
         "Presented a talk on Web Components at Halifax Tech Community Meetup Hfx.js. ",
       image:
-        "hfx-logo.jpg",
+        "/work/hfx-logo.jpg",
       links: [
         {
           title: "Slides",
@@ -271,7 +271,7 @@ export const DATA = {
     {
       title: "AWS Solutions Architect Associate",
       href: "https://www.credly.com/badges/cd86c6f3-bc23-46bb-8788-70332fab6b13/public_url",
-      logoUrl: "/aws-logo.png",
+      logoUrl: "/work/aws-logo.png",
       start: "Aug 2023",
       end: "Aug 2026",
       description: "Passed official AWS Solutions Architect Associate exam",
